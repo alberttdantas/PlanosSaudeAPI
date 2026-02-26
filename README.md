@@ -10,7 +10,7 @@ API RESTful para gerenciamento de beneficiários e contratações de planos de saúd
 
 Clone o repositório:
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/alberttdantas/PlanosSaudeAPI.git
 ```
 
 Restaure os pacotes NuGet:
